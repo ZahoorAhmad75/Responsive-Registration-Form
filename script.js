@@ -3,19 +3,23 @@ const nameField = document.getElementById("nameField");
 const signinBtn = document.getElementById("signinBtn");
 const signupBtn = document.getElementById("signupBtn");
 const cPassword = document.getElementById("cPassword");
-const toggleIcons = document.querySelectorAll("togglePassword");
+const cPasswordBox = document.getElementById("cPasswordBox");   // NEW CHANGE: confirm password ka poora dabba
+// NEW CHANGE: pehle "togglePassword" likha tha (dot nahi tha), is liye koi icon pakda hi nahi jata tha
+const toggleIcons = document.querySelectorAll(".togglePassword");
 
 signupBtn.onclick = function (){
     title.innerHTML = "Sign Up";
     nameField.style.display = "block";
     cPassword.style.display = "block";
-    
+    cPasswordBox.style.display = "block";
+
 }
 
 signinBtn.onclick = function (){
     title.innerHTML = "Login";
     nameField.style.display = "none";
     cPassword.style.display = "none";
+    cPasswordBox.style.display = "none";
 
 }
 

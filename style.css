@@ -7,7 +7,7 @@
 
 .container {
     width: 100%;
-    height: 100vh;
+    min-height: 100vh;   /* NEW CHANGE: height ki jagah min-height, taake chhoti screen par form kat na jaye */
     background-color: rgb(91, 117, 109);
     display: flex;
     justify-content: center;
@@ -43,7 +43,9 @@ input {
     margin: 12px 0px;
 }
 
-input[type="text"] {
+/* NEW CHANGE: pehle input[type="text"] tha, jis se password "show" karte hi (type=text) field chhup jata tha.
+   Ab sirf Name wali field shuru me chhupi rehti hai. */
+#nameField {
     display: none;
 }
 
@@ -56,9 +58,16 @@ input[type="text"] {
     right: 15px;
     top: 50%;
     transform: translateY(-50%);
+    cursor: pointer;   /* NEW CHANGE: aankh par hath wala cursor */
 }
 
 #cPassword {
+    display: none;
+}
+
+/* NEW CHANGE: Confirm password ka poora dabba (field + aankh wali icon) shuru me chhupa rahe,
+   warna login par doosri aankh bahar alag nazar aati thi */
+#cPasswordBox {
     display: none;
 }
 
@@ -115,11 +124,12 @@ input[type="button"]:hover {
 }
 
 /* CSS to achieve responsiveness */
-@media screen and(max-width: 700px) {
+/* NEW CHANGE: "and(" ke beech space nahi tha, is liye ye poora media query chalta hi nahi tha.
+   Ab "and (" likha hai. Chhoti screen par card poori chaudai (20px side margin chhor kar) lega. */
+@media screen and (max-width: 700px) {
     .form-box {
-        width: 100%;
+        width: calc(100% - 40px);
+        max-width: none;
+        padding: 20px;
     }
-
 }
-
-;
