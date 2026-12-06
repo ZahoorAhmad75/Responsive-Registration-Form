@@ -4,7 +4,7 @@ A responsive registration (sign-up) form built with HTML, CSS and JavaScript. Th
 
 ## Live Demo
 
-https://zahoorahmad75.github.io/registration-form/
+[https://zahoorahmad75.github.io/Responsive-Registration-Form/]
 
 ## Features
 
